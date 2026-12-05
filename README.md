@@ -1,6 +1,6 @@
-# Jiho Kim
+# @genie0-lab
 
-**Independent Builder & AI Workflow Developer** · [@gjiho022-design](https://github.com/gjiho022-design)
+**Independent Builder & AI Workflow Developer** · [@genie0-lab](https://github.com/genie0-lab)
 
 I build small, self-hosted systems that connect AI models to the devices and tools people already use — legacy tablets, phones, CLIs, and messaging workspaces. Most of my work is about making automation feel local, cheap to run, and useful every day.
 
